@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title></title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="ash.css">
+    </head>
+    <body>
+        <ul class="nav justify-content-end">
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Menu
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Flowers</a></li>
+                  <li><a class="dropdown-item" href="#">Bundle</a></li>
+                </ul>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact Us</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#" style="font-style: italic;">Order Now</a>
+              </li>
+        </ul>
+        
+        <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="Images/Shop.jpg" class="d-block w-100" alt="shop">
+              </div>
+              <div class="carousel-item">
+                <img src="Images/S1.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="Images/S2.jpg" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item">
+                <img src="Images/S3.jpg" class="d-block w-100" alt="...">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <h3>Welcome to Flowerist World by Nabi! <span class="badge text-bg-secondary"></span></h3>
+        <p><center>More Flower, More Love.</center></p>
+        <h2>Featured <span class="badge text-bg-secondary"></span></h2>
+        <div class="card" style="width: 18rem;">
+            <img src="Images/B1.jpg" class="card-img-top" alt="Love">
+            <div class="card-body">
+              <h5 class="card-title">Chocolate & Wine Bundle</h5>
+              <a href="#" class="btn btn-primary">Order now</a>
+            </div>
+          </div>
+        <div class="card" style="width: 18rem;">
+            <img src="Images/B2.jpg" class="card-img-top" alt="Lovely">
+            <div class="card-body">
+              <h5 class="card-title">Heart Roses Bundle</h5>
+              <a href="#" class="btn btn-primary">Order Now</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="Images/B3.jpg" class="card-img-top" alt="pink love">
+            <div class="card-body">
+              <h5 class="card-title">Dried Flowers & Chocolate</h5>
+              <a href="#" class="btn btn-primary">Order Now</a>
+            </div>
+        </div>
+        <div class="card" style="width: 18rem;">
+            <img src="Images/B4.jpg" class="card-img-top" alt="Brown Love">
+            <div class="card-body">
+              <h5 class="card-title">Circular Love Bundle</h5>
+              <a href="#" class="btn btn-primary">Order Now</a>
+            </div>
+        </div>
+        <h2>Menu <span class="badge text-bg-secondary"></span></h2>
+        <div class="card-group" style="padding-top: 5%;">
+            <div class="card" style="width: 18rem;">
+              <img src="Images/F1.jpg" class="card-img-top" alt="menu-1">
+              <div class="card-body">
+                <h5 class="card-title">Pink Love</h5>
+              </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+              <img src="Images/F2.jpg" class="card-img-top" alt="menu-2">
+              <div class="card-body">
+                <h5 class="card-title">Burning Love</h5>
+              </div>
+            </div>
+            <div class="card">
+              <img src="Images/F3.jpg" class="card-img-top" alt="menu-3">
+              <div class="card-body">
+                <h5 class="card-title">Pinkies</h5>
+              </div>
+            </div>
+            <div class="card">
+                <img src="Images/F4.jpg" class="card-img-top" alt="menu-4">
+                <div class="card-body">
+                  <h5 class="card-title">Browny Pink</h5>
+                </div>
+              </div><div class="card">
+                <img src="Images/F5.jpg" class="card-img-top" alt="menu-5">
+                <div class="card-body">
+                  <h5 class="card-title">Sunny Love</h5>
+                </div>
+              </div>
+          </div>
+          <div class="col-lg-7" style="padding: 10%;">
+            <form class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <label for="contactName" class="form-label fw-medium">
+                    Name
+                </label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    class="form-control form-control-lg"
+                    placeholder="Your full name"
+                    required/>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+
+                <div class="col-sm-6">
+                  <label for="contactEmail" class="form-label fw-medium">
+                    Email
+                  </label>
+
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    class="form-control form-control-lg"
+                    placeholder="you@example.com"
+                    required/>
+
+                  <div class="invalid-feedback">
+                    Please enter a valid email.
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label for="contactMessage" class="form-label fw-medium">
+                    Message
+                  </label>
+
+                  <textarea
+                    id="contactMessage"
+                    class="form-control form-control-lg"
+                    rows="5"
+                    placeholder="Tell me about your experience in our shop..."
+                    required
+                  ></textarea>
+
+                  <div class="invalid-feedback">Please write a message.</div>
+                </div>
+
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary btn-lg w-100">
+                    Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div
+      class="modal fade"
+      id="projectModal"
+      tabindex="-1"
+      aria-labelledby="projectModalLabel"
+      aria-hidden="true">
+
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="projectModalLabel">
+              Shop
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+
+          <div class="modal-body">
+          </div>
+
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal" >
+              Close
+            </button>
+            <a href="#contact" class="btn btn-primary" data-bs-dismiss="modal">
+              Contact Me
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+</html>
